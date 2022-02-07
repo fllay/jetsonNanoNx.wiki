@@ -1,0 +1,20 @@
+install pycuda
+
+```
+sudo pip3 install --global-option=build_ext --global-option="-I/usr/local/cuda/include" --global-option="-L/usr/local/cuda/lib64" pycuda
+```
+
+yolo4-tiny custom data
+[https://blog.roboflow.com/train-yolov4-tiny-on-custom-data-lighting-fast-detection/](https://blog.roboflow.com/train-yolov4-tiny-on-custom-data-lighting-fast-detection/)
+
+original Colab link
+
+[https://colab.research.google.com/drive/1PWOwg038EOGNddf6SXDG5AsC8PIcAe-G?usp=sharing](https://colab.research.google.com/drive/1PWOwg038EOGNddf6SXDG5AsC8PIcAe-G?usp=sharing)
+
+My new colab notebook
+
+[https://colab.research.google.com/drive/1n_sq_QNnm-ULV0v6GYjN8bidVmW4xwro?usp=sharing](https://colab.research.google.com/drive/1n_sq_QNnm-ULV0v6GYjN8bidVmW4xwro?usp=sharing)
+
+Github for tensorrt demo (This is only woking example I found so far)
+
+[https://github.com/jkjung-avt/tensorrt_demos](https://github.com/jkjung-avt/tensorrt_demos)
