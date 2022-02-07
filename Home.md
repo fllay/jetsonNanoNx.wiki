@@ -18,3 +18,8 @@ My new colab notebook
 Github for tensorrt demo (This is only woking example I found so far)
 
 [https://github.com/jkjung-avt/tensorrt_demos](https://github.com/jkjung-avt/tensorrt_demos)
+
+
+if `cuDNN Error: CUDNN_STATUS_BAD_PARAM on darknet/src/convolutional_kernels.cu : () : line: 533.` occurs
+
+![https://github.com/AlexeyAB/darknet/issues/7153](https://github.com/AlexeyAB/darknet/issues/7153)
