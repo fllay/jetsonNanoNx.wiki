@@ -4,6 +4,8 @@ install pycuda
 sudo pip3 install --global-option=build_ext --global-option="-I/usr/local/cuda/include" --global-option="-L/usr/local/cuda/lib64" pycuda
 ```
 
+onnx 1.4.1 only
+
 yolo4-tiny custom data
 [https://blog.roboflow.com/train-yolov4-tiny-on-custom-data-lighting-fast-detection/](https://blog.roboflow.com/train-yolov4-tiny-on-custom-data-lighting-fast-detection/)
 
