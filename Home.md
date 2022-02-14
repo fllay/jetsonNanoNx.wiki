@@ -6,6 +6,7 @@ sudo pip3 install --global-option=build_ext --global-option="-I/usr/local/cuda/i
 onyx dependency
 
 ```
+sudo apt-get install  libprotoc-dev protobuf-compiler
 sudo pip3 install pybind11
 ```
 
