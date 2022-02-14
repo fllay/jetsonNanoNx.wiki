@@ -3,6 +3,11 @@ install pycuda
 ```
 sudo pip3 install --global-option=build_ext --global-option="-I/usr/local/cuda/include" --global-option="-L/usr/local/cuda/lib64" pycuda
 ```
+onyx dependency
+
+```
+sudo pip3 install pybind11
+```
 
 onnx 1.4.1 only
 
