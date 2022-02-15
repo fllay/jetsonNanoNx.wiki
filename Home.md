@@ -35,3 +35,21 @@ if `cuDNN Error: CUDNN_STATUS_BAD_PARAM on darknet/src/convolutional_kernels.cu 
 
 
 Try to reduce batch size (=increase subdivision)
+
+
+
+
+links
+
+Line detection using RESMET-18
+https://github.com/NVIDIA-AI-IOT/jetbot
+
+
+MObilenet SDD Jetson Nano
+https://github.com/dusty-nv/jetson-inference
+
+
+Yolo
+https://github.com/jkjung-avt/tensorrt_demos
+
+
